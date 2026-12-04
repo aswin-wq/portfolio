@@ -20,6 +20,27 @@ body {
   background: var(--background);
 }
 
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 1;
+  padding: 8px 12px;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  color: #ffffff;
+  background: var(--accent-dark);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+a:focus-visible {
+  outline: 3px solid #b24700;
+  outline-offset: 4px;
+}
+
 header {
   display: flex;
   align-items: center;
@@ -156,6 +177,16 @@ h2 {
 
 .project-card p {
   color: var(--muted);
+}
+
+footer {
+  padding: 24px 20px;
+  color: var(--muted);
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
 }
 
 @media (max-width: 640px) {
